@@ -1,0 +1,198 @@
+/* Custom Variables para sa Modern Look */
+:root {
+    --primary-orange: #ff6b35; /* Orange color mula sa foodislice design */
+    --bg-light: #f8f9fb;
+    --text-dark: #2d3436;
+    --soft-shadow: rgba(0, 0, 0, 0.05);
+    --hover-orange: #fffaf8;
+    --active-orange: #fff0eb;
+}
+
+body {
+    background-color: var(--bg-light) !important;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+}
+
+/* 1. SIDEBAR DESIGN (image_47911f.png style) - FIXED LAYOUT */
+.sidebar {
+    transition: all 0.3s ease;
+    height: 100vh;
+    background: white;
+    position: sticky;
+    top: 0;
+}
+
+.dashboard-link {
+    font-size: 0.9rem;
+    color: #636e72 !important;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 5px;
+    border-radius: 12px;
+}
+
+.dashboard-link:hover {
+    background-color: var(--hover-orange);
+    color: var(--primary-orange) !important;
+    transform: translateX(5px);
+}
+
+.dashboard-link.active {
+    background-color: var(--active-orange) !important;
+    color: var(--primary-orange) !important;
+    font-weight: 600;
+    border: 1px solid rgba(255, 107, 53, 0.1) !important;
+}
+
+.dashboard-link span.fs-5 {
+    width: 25px;
+    text-align: center;
+}
+
+/* 2. HEADER & SEARCH (Permanent Size) */
+.search-container {
+    width: 450px !important;
+    min-width: 300px;
+    flex-shrink: 0;
+}
+
+#search-input {
+    width: 100%;
+}
+
+/* 3. HISTORY TABLE DESIGN - ALIGNED TO DASHBOARD STYLE */
+.history-container {
+    padding: 20px;
+}
+
+.history-card {
+    background: #ffffff;
+    border: 1px solid #f0f0f0 !important;
+    border-radius: 25px !important;
+    padding: 20px !important;
+    box-shadow: 0 10px 30px var(--soft-shadow);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f8f9fa !important;
+    border: none;
+    color: #636e72;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    padding: 15px;
+}
+
+.table tbody td {
+    border-bottom: 1px solid #f1f3f5;
+    padding: 15px;
+    font-size: 0.85rem;
+    vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+    border: none;
+}
+
+/* Status Badges gaya ng sa foodislice */
+.badge-type {
+    background-color: var(--active-orange);
+    color: var(--primary-orange);
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.75rem;
+}
+
+.price-text {
+    color: var(--primary-orange);
+    font-weight: 800;
+}
+
+/* 4. DROPDOWN & NOTIFICATION */
+.dropdown-menu {
+    border-radius: 15px !important;
+    border: none !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+}
+
+.dropdown-item:hover {
+    background-color: var(--hover-orange) !important;
+    color: var(--primary-orange) !important;
+}
+
+.btn-bell img:hover {
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+
+/* Responsiveness */
+@media (max-width: 992px) {
+    .sidebar {
+        height: auto;
+        position: relative;
+    }
+    .search-container {
+        width: 100% !important;
+    }
+}
+
+
+/* 2. FILTER BUTTONS DESIGN (image_d1bd0c.png style) */
+.filter-btn {
+    background: #ffffff;
+    border: 1.5px solid #f0f0f0; /* Manipis na border */
+    border-radius: 50px; /* Pill shape gaya ng 'All' button */
+    padding: 10px 24px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #636e72;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+/* Hover Effect: "Tatalbog" at mag-o-orange ang border */
+.filter-btn:hover {
+    border-color: var(--primary-orange);
+    background-color: var(--hover-orange);
+    color: var(--primary-orange) !important;
+    transform: translateY(-3px); /* Angat effect */
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.15);
+}
+
+/* Active State: Kapag ito ang kasalukuyang filter */
+.filter-btn.active {
+    border: 2.5px solid var(--primary-orange) !important;
+    background-color: white !important;
+    color: var(--primary-orange) !important;
+}
+
+/* Table Card Layout (image_d1ae60.png style) */
+.card.history-card {
+    border-radius: 20px !important;
+    border: 1px solid #f0f0f0 !important;
+    overflow: hidden;
+}
+
+.table thead th {
+    background: #fdfdfd !important;
+    color: #b2bec3 !important;
+    font-size: 0.75rem !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 20px !important;
+}

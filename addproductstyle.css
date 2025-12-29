@@ -1,0 +1,105 @@
+
+/* Custom Variables mula sa menu.php */
+:root {
+    --primary-orange: #ff6b35;
+    --hover-orange: #fffaf8;
+    --active-orange: #fff0eb;
+    --bg-light: #f8f9fb;
+    --text-dark: #2d3436;
+}
+
+body {
+    background-color: var(--bg-light) !important;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+}
+
+/* SIDEBAR STYLE (Consistent to Dashboard) */
+.sidebar {
+    background: white;
+}
+
+.dashboard-link {
+    font-size: 0.9rem;
+    color: #636e72 !important;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 5px;
+    border-radius: 12px;
+}
+
+.dashboard-link:hover {
+    background-color: var(--hover-orange);
+    color: var(--primary-orange) !important;
+    transform: translateX(5px);
+}
+
+.dashboard-link.active {
+    background-color: var(--active-orange) !important;
+    color: var(--primary-orange) !important;
+    font-weight: 600;
+    border: 1px solid rgba(255, 107, 53, 0.1) !important;
+}
+
+.dashboard-link span.fs-5 {
+    width: 25px;
+    text-align: center;
+}
+
+/* PRODUCT CARD DESIGN */
+.product-card {
+    border-radius: 25px !important;
+    border: 1px solid #f0f0f0 !important;
+}
+
+.form-label {
+    color: #636e72;
+    margin-bottom: 8px;
+}
+
+.form-control, .form-select {
+    border-radius: 12px !important;
+    padding: 12px 15px;
+    border: 1.5px solid #eee;
+    font-size: 0.9rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.1);
+}
+
+/* UPLOAD AREA */
+.upload-area {
+    border: 2px dashed #ddd !important;
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    border-color: var(--primary-orange) !important;
+    background-color: var(--hover-orange) !important;
+}
+
+/* BUTTONS */
+.btn-orange {
+    background-color: var(--primary-orange) !important;
+    color: white !important;
+    border: none;
+    border-radius: 15px !important;
+    transition: 0.3s;
+}
+
+.btn-orange:hover {
+    background-color: #e85a28 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 107, 53, 0.2);
+}
+
+.profile-box {
+    border-radius: 16px;
+    cursor: default;
+}

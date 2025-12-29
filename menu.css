@@ -1,0 +1,247 @@
+/* Custom Variables para sa Modern Look */
+:root {
+    --primary-orange: #ff6b35; /* Orange color mula sa foodislice design */
+    --bg-light: #f8f9fb;
+    --text-dark: #2d3436;
+    --soft-shadow: rgba(0, 0, 0, 0.05);
+    --hover-orange: #fffaf8;
+    --active-orange: #fff0eb;
+}
+
+body {
+    background-color: var(--bg-light) !important;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+}
+
+/* 1. SIDEBAR DESIGN (image_47911f.png style) */
+.sidebar {
+    transition: all 0.3s ease;
+    height: 100vh;
+}
+
+.dashboard-link {
+    font-size: 0.9rem;
+    color: #636e72 !important;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 5px;
+    border-radius: 12px;
+}
+
+.dashboard-link:hover {
+    background-color: var(--hover-orange);
+    color: var(--primary-orange) !important;
+    transform: translateX(5px);
+}
+
+.dashboard-link.active {
+    background-color: var(--active-orange) !important;
+    color: var(--primary-orange) !important;
+    font-weight: 600;
+    border: 1px solid rgba(255, 107, 53, 0.1) !important;
+}
+
+.dashboard-link span.fs-5 {
+    width: 25px;
+    text-align: center;
+}
+
+/* 2. PROFILE DROPDOWN (image_9cacef.png style) */
+.dropdown-menu {
+    border-radius: 15px !important;
+    border: none !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+}
+
+.dropdown-item {
+    padding: 10px 20px !important;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.dropdown-item:hover {
+    background-color: var(--hover-orange) !important;
+    color: var(--primary-orange) !important;
+}
+
+/* 3. CATEGORY CARDS (image_3c3b58.png style) */
+#category-area {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 10px 5px;
+    scrollbar-width: none;
+}
+
+#category-area::-webkit-scrollbar {
+    display: none;
+}
+
+.category-card {
+    background: #ffffff;
+    border: 1.5px solid #f0f0f0;
+    border-radius: 16px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.category-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #636e72;
+}
+
+.category-card:hover {
+    border-color: var(--primary-orange);
+    background-color: var(--hover-orange);
+    transform: translateY(-2px);
+}
+
+.category-card.active-card {
+    border: 2.5px solid var(--primary-orange) !important;
+    background-color: var(--hover-orange);
+}
+
+.category-card.active-card .category-name {
+    color: var(--primary-orange);
+}
+
+/* 4. MENU CARD DESIGN (image_3a65bc.jpg style) */
+.menu-card {
+    background: #ffffff;
+    border: 1px solid #f0f0f0 !important;
+    border-radius: 25px !important;
+    padding: 15px !important;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 15px 30px rgba(0,0,0,0.05) !important;
+}
+
+.card-img-container {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.card-img-container img {
+    max-height: 90px;
+    width: auto;
+    object-fit: contain;
+}
+
+.menu-card h6 {
+    font-size: 0.85rem !important; 
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: var(--text-dark);
+}
+
+.text-orange {
+    color: var(--primary-orange) !important;
+    font-weight: 800;
+}
+
+/* 5. INVOICE & ORDER LIST */
+.invoice-panel {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 4px 20px var(--soft-shadow);
+}
+
+.order-row {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #f1f3f5;
+    transition: 0.2s;
+}
+
+#order-list::-webkit-scrollbar {
+    width: 4px;
+}
+#order-list::-webkit-scrollbar-thumb {
+    background: #e0e0e0;
+    border-radius: 10px;
+}
+
+/* 6. BUTTONS */
+.btn-orange {
+    background-color: var(--primary-orange) !important;
+    color: white !important;
+    border-radius: 14px !important;
+    font-weight: 600;
+}
+
+.btn-wishlist {
+    background: #f1f3f5;
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #495057;
+}
+
+.btn-order-now {
+    background: var(--primary-orange);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+/* 7. MODAL & RESPONSIVE */
+.modal-content {
+    border-radius: 28px !important;
+}
+
+#menu-area .col {
+    padding: 8px !important;
+}
+
+@media (max-width: 576px) {
+    .menu-card .card-img-container { height: 100px; }
+}
+
+/* Permanent Size para sa Search Bar */
+.search-container {
+    width: 450px !important; /* Maaari mong baguhin ang haba depende sa gusto mo */
+    min-width: 300px; /* Para hindi ito masyadong lumiit sa mobile */
+    flex-shrink: 0; /* Pinipigilan ang Bootstrap na "ipitin" ang size nito */
+}
+
+/* Siguraduhin na ang input ay kakainin ang buong width ng container */
+#search-input {
+    width: 100%;
+}
+
+/* Hover effect para sa notification icon */
+.btn img:hover {
+    transform: scale(1.1);
+    transition: 0.2s;
+}
